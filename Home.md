@@ -4,6 +4,6 @@
 
 Installing the plugin [[English](https://github.com/hinantin/LibreOfficePlugin/wiki/Installing-the-plugin)]
 
-Guía de instalación del complenento [Español]
+Guía de instalación del complenento [[Español](https://github.com/hinantin/LibreOfficePlugin/wiki/Gu%C3%ADa-de-instalaci%C3%B3n-del-complemento)]
 
 
