@@ -2,7 +2,7 @@
 ### ¡Bienvenido a la Wiki del complemento de LibreOffice para el Quechua!
 ### Allin hamusqa!
 
-Installing the plugin [English]
+Installing the plugin [[English](https://github.com/hinantin/LibreOfficePlugin/wiki/Installing-the-plugin)]
 
 Guía de instalación del complenento [Español]
 
